@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Demo Espresso A11y</string>
+    <string name="login_title">Sign in</string>
+    <string name="login_subtitle">Use the demo credentials to continue.</string>
+    <string name="username_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_cta">Login</string>
+    <string name="demo_credentials_hint">Demo: demo@browserstack.com / Password123</string>
+    <string name="error_invalid_credentials">Invalid credentials. Try %1$s</string>
+    <string name="home_banner">Welcome to BrowserStack Integration Guide</string>
+    <string name="home_subtitle">You are now signed in to the demo experience.</string>
+    <string name="home_get_started">Get Started</string>
+    <string name="instructions_title">BrowserStack Espresso Guide</string>
+</resources>
+
