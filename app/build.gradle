@@ -14,7 +14,7 @@ android {
 
     defaultConfig {
         applicationId "com.example.espressoa11y"
-        minSdk 26
+        minSdk 28
         targetSdk 35
         versionCode 1
         versionName "1.0"
@@ -34,12 +34,12 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
     }
 
     kotlinOptions {
-        jvmTarget = '17'
+        jvmTarget = '21'
     }
 
     buildFeatures {
@@ -56,9 +56,15 @@ android {
                     'META-INF/NOTICE',
                     'META-INF/NOTICE.txt',
                     'META-INF/notice.txt',
-                    'META-INF/ASL2.0'
+                    'META-INF/ASL2.0',
+                    'META-INF/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat'
             ]
         }
+    }
+
+    project.configurations {
+        all*.exclude module: 'log4j-api'
+        all*.exclude module: 'jakarta.xml.bind-api'
     }
 }
 
@@ -80,4 +86,10 @@ dependencies {
         exclude group: 'com.google.code.findbugs', module: 'jsr305'
     }
 }
+
+// BrowserStack gradle-plugin removed for testing
+// apply plugin: "com.browserstack.gradle"
+//
+// browserStackConfig {
+// }
 
