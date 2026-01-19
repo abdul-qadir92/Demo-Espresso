@@ -1,6 +1,11 @@
 plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
+    id 'com.browserstack.gradle-tool'
+}
+
+configurations.all {
+    exclude group: 'com.google.code.findbugs', module: 'jsr305'
 }
 
 android {
@@ -9,7 +14,7 @@ android {
 
     defaultConfig {
         applicationId "com.example.espressoa11y"
-        minSdk 24
+        minSdk 26
         targetSdk 35
         versionCode 1
         versionName "1.0"
@@ -70,5 +75,9 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-web:3.6.1'
     androidTestImplementation 'androidx.test:runner:1.6.2'
     androidTestImplementation 'androidx.test:rules:1.6.1'
+
+    androidTestImplementation('com.browserstack:browserstack-java-sdk:1.50.2') {
+        exclude group: 'com.google.code.findbugs', module: 'jsr305'
+    }
 }
 
