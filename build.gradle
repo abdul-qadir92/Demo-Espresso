@@ -2,7 +2,6 @@ buildscript {
     repositories {
         google()
         maven { url 'https://maven.google.com' }
-        jcenter()
         mavenLocal()
         mavenCentral()
         maven { url "https://repo.maven.apache.org/maven2" }
@@ -11,21 +10,12 @@ buildscript {
     }
 
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.6.1'
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.23"
+        classpath 'com.android.tools.build:gradle:8.5.0'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.21"
         classpath 'com.browserstack:gradle-tool:1.2.0'
+        classpath "com.browserstack:browserstack-gradle-plugin:3.1.6"
         // BrowserStack gradle-plugin removed for testing
         // classpath "gradle.plugin.com.browserstack.gradle:browserstack-gradle-plugin:3.0.0"
-    }
-}
-
-allprojects {
-    repositories {
-        maven { url 'https://maven.google.com' }
-        jcenter()
-        mavenCentral()
-        google()
-        maven { url "https://oss.sonatype.org/content/repositories/snapshots" }
     }
 }
 
