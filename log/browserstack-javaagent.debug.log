@@ -1,7 +1,0 @@
-20:32:35.409 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - Starting Browserstack Helper plugin
-20:32:38.872 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - Found AndroidTest for variant: debug
-20:32:38.968 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - No AndroidTest found for variant: release
-20:32:42.817 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - Setting asset output dir for main app task: debugGenerateAsset /Users/qadir/Demo-espresso-a11y/app/build/intermediates/assets/debug/mergeDebugAssets
-20:32:48.463 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - Starting Browserstack Helper plugin
-20:32:48.588 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - Found AndroidTest for variant: debug
-20:32:48.601 [Daemon worker Thread 2] INFO  c.b.BrowserstackGradleTool - No AndroidTest found for variant: release
